@@ -40,3 +40,7 @@ void APlayer::Render()
 void APlayer::ApplyDamage(AActor*Other)
 {
 }
+
+void APlayer::Movement(int KeyCode)
+{
+}
